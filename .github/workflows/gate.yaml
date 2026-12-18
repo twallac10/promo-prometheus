@@ -28,7 +28,7 @@ jobs:
           ref: main
           fetch-depth: 0
       - id: guardrails
-        uses: twallac10/promo-workflows/actions/guardrails@v0.6.0
+        uses: twallac10/promo-workflows/actions/guardrails@v0.7.0
         with:
           token: ${{ github.token }}
 
